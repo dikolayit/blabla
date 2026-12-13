@@ -202,7 +202,7 @@
             <!-- Краткие подтверждённые бейджи условий -->
             <div class="flex flex-wrap gap-2.5 pt-1">
               <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs sm:text-sm font-medium">
-                Девушки — БЕСПЛАТНО
+                Девушкам до 00:00 бесплатно, после — 1&#160;500&#160;₸
               </span>
               <span class="px-3.5 py-1.5 rounded-xl bg-white/5 border border-white/10 text-zinc-300 text-xs sm:text-sm font-medium">
                 Парни — платный вход
@@ -337,8 +337,8 @@
 
               <div class="rounded-2xl bg-emerald-950/25 border border-emerald-500/25 p-4">
                 <span class="text-xs text-emerald-300/80 block">Вход для девушек</span>
-                <span class="text-sm sm:text-base font-bold text-emerald-400 mt-1 block">БЕСПЛАТНО</span>
-                <span class="text-xs text-zinc-400">По правилам клуба</span>
+                <span class="text-sm sm:text-base font-bold text-emerald-400 mt-1 block">До 00:00 бесплатно</span>
+                <span class="text-xs sm:text-sm font-medium text-zinc-200">После 00:00 — 1&#160;500&#160;₸</span>
               </div>
 
               <div class="rounded-2xl bg-black/40 border border-white/10 p-4">
@@ -425,6 +425,27 @@
               Галерея клуба и мероприятий
             </h2>
           </div>
+        </div>
+
+        <div class="mx-auto mb-6 grid max-w-[38rem] grid-cols-2 gap-3 sm:gap-6">
+          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-[#111118] sm:rounded-3xl">
+            <video controls playsinline preload="none" width="576" height="1024"
+              poster="media/dancefloor-overview-poster.jpg" aria-labelledby="dancefloor-overview"
+              class="block h-auto w-full aspect-[9/16] object-contain bg-black">
+              <source src="media/dancefloor-overview.mp4" type="video/mp4">
+              Ваш браузер не поддерживает видео.
+            </video>
+            <figcaption id="dancefloor-overview" class="p-3 text-sm text-zinc-200 sm:p-4">Вид на танцпол</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-[#111118] sm:rounded-3xl">
+            <video controls playsinline preload="none" width="576" height="1024"
+              poster="media/dancefloor-crowd-poster.jpg" aria-labelledby="dancefloor-crowd"
+              class="block h-auto w-full aspect-[9/16] object-contain bg-black">
+              <source src="media/dancefloor-crowd.mp4" type="video/mp4">
+              Ваш браузер не поддерживает видео.
+            </video>
+            <figcaption id="dancefloor-crowd" class="p-3 text-sm text-zinc-200 sm:p-4">В толпе на танцполе</figcaption>
+          </figure>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
