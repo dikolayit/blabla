@@ -92,6 +92,8 @@
       .hero-actions a { min-height: 58px; }
     }
   </style>
+  <link rel="stylesheet" href="video-gallery.css">
+  <script src="video-gallery.js" defer></script>
 </head>
 <body class="bg-[#09090D] text-zinc-100 font-sans antialiased selection:bg-pink-500/30 selection:text-pink-200 overflow-x-hidden">
 
@@ -418,40 +420,62 @@
     <!-- 4. ГАЛЕРЕЯ КЛУБА И МЕРОПРИЯТИЙ -->
     <section id="gallery" class="py-16 sm:py-24 border-b border-white/10">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
-          <div>
-            <span class="text-xs font-semibold uppercase tracking-widest text-purple-400">Атмосфера и кадры</span>
-            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-2">
-              Галерея клуба и мероприятий
-            </h2>
+        <div class="video-gallery">
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mb-5 sm:mb-7">
+            Галерея клуба
+          </h2>
+
+          <div class="video-gallery-layout">
+            <a class="video-feature" href="media/dancefloor-overview.mp4"
+               data-video-title="Вид на танцпол" data-video-poster="media/dancefloor-overview-poster.jpg">
+              <img src="media/dancefloor-overview-poster.jpg" alt="" loading="lazy">
+              <span class="video-feature-label">
+                <span class="video-play" aria-hidden="true"></span>
+                Смотреть атмосферу
+              </span>
+            </a>
+
+            <div class="video-thumb-grid">
+              <a class="video-thumb" href="media/dancefloor-crowd.mp4"
+                 data-video-title="В толпе на танцполе" data-video-poster="media/dancefloor-crowd-poster.jpg">
+                <span class="video-thumb-image">
+                  <img src="media/dancefloor-crowd-poster.jpg" alt="" loading="lazy">
+                  <span class="video-play" aria-hidden="true"></span>
+                </span>
+                <span>В толпе на танцполе</span>
+              </a>
+              <a class="video-thumb video-thumb--karaoke" href="media/IMG_8831.mp4"
+                 data-video-title="Караоке-вечер" data-video-poster="media/IMG_8831-poster.jpg">
+                <span class="video-thumb-image">
+                  <img src="media/IMG_8831-poster.jpg" alt="" loading="lazy">
+                  <span class="video-play" aria-hidden="true"></span>
+                </span>
+                <span>Караоке-вечер</span>
+              </a>
+            </div>
           </div>
-        </div>
 
-        <div class="mx-auto mb-6 grid max-w-[38rem] grid-cols-2 gap-3 sm:gap-6">
-          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-[#111118] sm:rounded-3xl">
-            <video controls playsinline preload="none" width="576" height="1024"
-              poster="media/dancefloor-overview-poster.jpg" aria-labelledby="dancefloor-overview"
-              class="block h-auto w-full aspect-[9/16] object-contain bg-black">
-              <source src="media/dancefloor-overview.mp4" type="video/mp4">
-              Ваш браузер не поддерживает видео.
-            </video>
-            <figcaption id="dancefloor-overview" class="p-3 text-sm text-zinc-200 sm:p-4">Вид на танцпол</figcaption>
-          </figure>
-          <figure class="overflow-hidden rounded-2xl border border-white/10 bg-[#111118] sm:rounded-3xl">
-            <video controls playsinline preload="none" width="576" height="1024"
-              poster="media/dancefloor-crowd-poster.jpg" aria-labelledby="dancefloor-crowd"
-              class="block h-auto w-full aspect-[9/16] object-contain bg-black">
-              <source src="media/dancefloor-crowd.mp4" type="video/mp4">
-              Ваш браузер не поддерживает видео.
-            </video>
-            <figcaption id="dancefloor-crowd" class="p-3 text-sm text-zinc-200 sm:p-4">В толпе на танцполе</figcaption>
-          </figure>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <figure class="overflow-hidden rounded-3xl bg-[#111118] border border-white/10"><video controls playsinline preload="metadata" poster="media/IMG_8838-poster.jpg" class="w-full aspect-[4/3] object-cover bg-black"><source src="media/IMG_8838.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><figcaption class="p-4 text-sm text-zinc-200">Свет и атмосфера клуба</figcaption></figure>
-          <figure class="overflow-hidden rounded-3xl bg-[#111118] border border-white/10"><video controls playsinline preload="metadata" poster="media/IMG_8834-poster.jpg" class="w-full aspect-[4/3] object-cover bg-black"><source src="media/IMG_8834.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><figcaption class="p-4 text-sm text-zinc-200">Вечеринки на танцполе</figcaption></figure>
-          <figure class="overflow-hidden rounded-3xl bg-[#111118] border border-white/10"><video controls playsinline preload="metadata" poster="media/IMG_8831-poster.jpg" class="w-full aspect-[4/3] object-cover bg-black"><source src="media/IMG_8831.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><figcaption class="p-4 text-sm text-zinc-200">Караоке-вечер</figcaption></figure>
+          <details class="video-more">
+            <summary>Ещё видео</summary>
+            <div class="video-thumb-grid">
+              <a class="video-thumb" href="media/IMG_8838.mp4"
+                 data-video-title="Свет и атмосфера клуба" data-video-poster="media/IMG_8838-poster.jpg">
+                <span class="video-thumb-image">
+                  <img src="media/IMG_8838-poster.jpg" alt="" loading="lazy">
+                  <span class="video-play" aria-hidden="true"></span>
+                </span>
+                <span>Свет и атмосфера клуба</span>
+              </a>
+              <a class="video-thumb" href="media/IMG_8834.mp4"
+                 data-video-title="Вечеринки на танцполе" data-video-poster="media/IMG_8834-poster.jpg">
+                <span class="video-thumb-image">
+                  <img src="media/IMG_8834-poster.jpg" alt="" loading="lazy">
+                  <span class="video-play" aria-hidden="true"></span>
+                </span>
+                <span>Вечеринки на танцполе</span>
+              </a>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -665,5 +689,13 @@
       });
     }
   </script>
+  <dialog class="video-dialog" aria-labelledby="video-dialog-title">
+    <div class="video-dialog-header">
+      <h2 id="video-dialog-title">Видео клуба</h2>
+      <button class="video-dialog-close" type="button" aria-label="Закрыть видео" autofocus>×</button>
+    </div>
+    <video controls playsinline preload="none">Ваш браузер не поддерживает видео.</video>
+    <p class="video-dialog-error" role="status" hidden>Не удалось загрузить видео.</p>
+  </dialog>
 </body>
 </html>
